@@ -1,0 +1,46 @@
+.accordion {
+  max-width: 900px;
+  margin: 20px auto;
+  
+}
+
+.accordion-item {
+  border-bottom: 1px solid rgba(162, 123, 92, 0.5);
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.accordion-header:hover {
+  background: rgba(162, 123, 92, 0.5);
+}
+
+.arrow {
+  transition: transform 0.3s;
+}
+
+/* Flecha girada cuando está activo */
+.accordion-header.active .arrow {
+  transform: rotate(90deg);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  background: #fafafa;
+  padding: 0 40px;
+  
+}
+
+/* contenido abierto */
+.accordion-content.open {
+  padding: 15px;
+  max-height: 450px !important;
+}

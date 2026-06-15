@@ -1,0 +1,608 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1, h2, h3{
+    margin: 0px;
+    padding: 0px;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+.main{
+    width: 60%;
+    margin: auto;
+}
+.main2{
+    width: 80%;
+    margin: auto;
+}
+.main3{
+    width: 100%;
+}
+.zoom{
+    overflow:hidden;
+    position:relative;
+}
+.zoom img{
+    width: 100%;
+    transition: transform 1s ease;
+}
+.zoom:hover img{
+    transform: scale(1.1);
+    filter: brightness(0.6);
+}
+.zoom:hover .overlay{
+    opacity: 1;
+}
+.zoom1{
+    overflow: hidden;
+}
+  
+.zoom1:hover img{
+    transform: scale(1.1);
+    transition: transform 1s ease;
+}
+.zoom-texto{
+    transition: color 0.5s ease;
+}
+.zoom-texto:hover{
+    color:rgb(61, 47, 36);
+}
+.overlay{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    opacity: 0; /* oculto al inicio */
+    transition: opacity 0.4s ease;
+}
+.cab {
+    display: flex;
+    padding: 20px 60px;
+    justify-content:space-between ;
+    background-color: rgba(246, 237, 225, 0.5);
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+.logo img{
+    height: 90px;
+    transition: all 0.3 ease;
+}
+.cab.scrolled{
+    padding: 10px 40px; /* menos altura */
+    background: rgba(246, 237, 225, 0.8);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.cab.scrolled .logo img {
+    height: 60px;
+}
+
+.hero{
+    
+    height: 100vh;
+}
+.idioma{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    color: rgba(44, 54, 57, 1);
+}
+
+.footer{
+    height: 320px;
+    background-color: rgba(246, 237, 225, 0.8);
+}
+.card{
+    max-height: 385px;
+    overflow: hidden;
+    padding: 20px;
+    border-bottom: 1px solid rgba(162, 123, 92, 0.5);
+    box-shadow: -2px 3px 31px -8px rgba(0,0,0,0.15);
+}
+
+.card:hover{
+    max-height: 560px;
+    transition: all 1s;
+}
+
+.flex{
+    display: flex;
+}
+.flexn{
+    display: flex;
+}
+.flexf{
+    display: flex;
+}
+.flexc{
+    flex-direction: column;
+}
+.jcenter{
+    justify-content: center;
+}
+.jend{
+    justify-items: end;
+}
+
+.jaro{
+    justify-content: space-around;
+}
+.jbet{
+    justify-content: space-between;
+}
+.tcenter{
+    text-align: center;
+}
+.tend{
+    text-align: end;
+}
+.tendmov{
+    text-align: left;
+}
+.pad{
+    padding: 20px;
+}
+.pl{
+    padding-left: 15px;
+}
+
+.pr{
+    padding-right: 15px;
+}
+.pll{
+    padding-left: 360px;
+}
+.prr{
+    padding-right: 360px;
+}
+.ptoph{
+    padding-top: 400px;
+}
+.ptop300{
+    padding-top: 300px;
+}
+.ptop200{
+    padding-top: 200px;
+}
+.ptop100{
+    padding-top: 100px;
+}
+.ptop80{
+    padding-top: 80px;
+}
+.ptop60{
+    padding-top: 60px;
+}
+.ptop40{
+    padding-top: 40px;
+}
+.ptop40tienes{
+    padding-top: 40px;
+}
+.ptop20{
+    padding-top: 20px;
+}
+.ptop10{
+    padding-top: 10px;
+}
+.ptop5{
+    padding-top: 5px;
+}
+.pb50{
+    padding-bottom: 50px;
+}
+.pb40{
+    padding-bottom: 40px;
+}
+.w10{
+    width: 10%;
+}
+.w25{
+    width: 23%;
+}
+.w33{
+    width: 33%;
+}
+.w50{
+    width: 50%;
+}
+.w100 {
+    width: 100%;
+}
+.w80{
+    width: 80%;
+    margin: auto;
+}
+.mauto{
+    margin: auto;
+}
+.ml{
+    margin-left: auto;
+}
+.mb100{
+    margin-bottom: 100px;
+}
+.mb200{
+    margin-bottom: 200px;
+}
+.mb200b{
+    margin-bottom: 200px;
+}
+.mb300{
+    margin-bottom:200px;
+}
+.mb50{
+    margin-bottom: 50px;
+}
+.mb50b{
+    margin-bottom: 50px;
+}
+.gap{
+    gap: 10px;
+}
+.gap2{
+    gap:40px;
+}
+.cajafondo{
+    height: 1100px;
+    background-color: rgba(246, 237, 225, 1);
+}
+.cajagranat{
+    height: 360px;
+    background-color: rgba(94, 37, 17, 1);
+    animation-name: colores;
+    animation-iteration-count: infinite;
+    animation-duration: 8s;
+}
+@keyframes colores{
+    0% { background-color: rgba(94, 37, 17, 1);}    /* 0seg */
+	25% { background-color: rgba(162, 123, 92, 1);} /* 2seg */
+	50% { background-color: rgba(94, 37, 17, 1);}  /* 4 seg */
+	75% { background-color: rgba(63, 78, 79, 1);} /* 6 seg */
+	100% { background-color: rgba(44, 54, 57, 1);}  /* 8seg */
+}
+.raya{
+    width: 700px;
+    height: 1.5px;
+    border-bottom: solid 1.5px rgba(162, 123, 92, 1);
+}
+.rayamedia{
+    width: 550px;
+    height: 1.5px;
+    border-bottom: solid 1.5px rgba(162, 123, 92, 1);
+}
+.rayapeque{
+    width: 250px;
+    height: 1.5px;
+    border-bottom: solid 1.5px rgba(162, 123, 92, 1);
+}
+.font1   {
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 45px;
+    font-weight: 400;
+    color: rgba(44, 54, 57, 1);
+}
+.font2{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 75px;
+    font-weight: 500;
+    letter-spacing: -4.8px;
+}
+.subraya{
+    width: 200px;
+    height: 1px;
+    border-left: solid 0px rgba(162, 123, 92, 1);
+}
+
+.font2:hover + .subraya{
+    border-left: solid 400px rgba(162, 123, 92, 1);
+    transition: 1.5s;
+}
+
+.font3{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: rgba(44, 54, 57, 1);
+}
+.font3bln{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: rgba(246, 237, 225, 1);
+
+}
+.font4{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(44, 54, 57, 1);
+}
+.font5{
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(44, 54, 57, 1);
+}
+.font6{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: rgba(44, 54, 57, 1);
+}
+.font6card{
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: rgba(44, 54, 57, 1);
+}
+.fontfoot{
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(44, 54, 57, 1);
+}
+.azclaro{
+    color: rgba(63, 78, 79, 1);
+}
+.granate{
+    color: rgba(94, 37, 17, 1);
+}
+.camel{
+    color: rgba(162, 123, 92, 1)
+}
+.beige{
+    color: rgba(246, 237, 225, 1);
+}
+.pantalla_movil{
+    display: none;
+}
+
+.container img{
+    width: 100%;
+    height: 100%;
+}
+
+.imgh{
+    background-image: url(img_webp/hero.png);
+    background-size: cover;
+}
+
+.imgproc{
+    background-image: url(img_webp/Proceso.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 100px;
+    background-position: center;
+}
+.imgproy{
+    background-image: url(img_webp/proyectos.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 90px;
+    background-position: center;
+}
+
+.imgtienes{
+    background-image: url(img_webp/tienes.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 200px;
+    transition: transform 1s ease;
+}
+.imgtienes:hover{
+    transform: scale(1.05);
+}
+.imgtenden{
+    background-image: url(img_webp/tendencias.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100px;
+}
+
+.imgcontacto{
+    background-image: url(img_webp/contacto.webp);
+    background-size: cover;
+    height: 360px;
+}
+hr {
+    border-color:rgba(162, 123, 92, 1);
+    width: 50%;
+}
+.mitad-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.img3 {
+  grid-column: span 2;
+}
+
+.imgredes{
+    background-image: url(img_webp/redes.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 50px;
+}
+
+.imgestudio1{
+    background-image: url(img_webp/estudio1.webp);
+    background-size: cover;
+    height: 500px;
+    width: 80%;
+}
+.imgestudio2{
+    background-image: url(img_webp/estudio2.webp);
+    background-size: cover;
+    height: 500px;
+    width: 80%;
+}
+
+@media (max-width: 768px) {
+
+    .main, .main2{
+        width: 96%;
+    }
+    .footer{
+        height: 470px;
+    }
+    .txt{
+        padding: 10px;
+    }
+    .flex{
+        
+        flex-direction: column;
+    }
+    .flexn{
+        flex-wrap: wrap;
+    }
+    .tendmov{
+        text-align: end;
+    }
+    .card{
+        max-height: 400px;
+    }
+    .card:hover{
+        max-height: 600px;
+    }
+    
+    .mb50b{
+        margin-bottom: 5px;
+    }
+    .mb100{
+        margin-bottom: 50px;
+    }
+    .mb200{
+        margin-bottom: 250px;
+    }
+    .mb200b{
+        margin-bottom: 140px;
+    }
+    .mb300{
+        margin-bottom:300px;
+    }
+    .pll, .prr{
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .ptoph{
+        padding-top: 300px;
+    }
+    .ptop100, .ptop60, .ptop80{
+        padding-top: 50px;
+    }
+    .ptop300{
+        padding-top: 200px;
+    }
+    .ptop40tienes{
+        padding-top: 10px;
+    }
+    .pb40{
+        padding-bottom: 20px;
+    }
+    .w10{
+        width: 25%;
+    }
+    .w25{
+        width: 49%;
+    }
+   
+    .w50, .w80, .w33{
+        width: 100%;
+    }
+
+    .gap{
+        gap: 5px;
+    }
+    .raya{  
+        width: 270px;
+    }
+    .rayamedia{
+        width: 200px;
+    }
+    .rayapeque{
+        width: 200px;
+    }
+    .cajafondo{
+        height: 1000px;
+    }
+    .cajagranat{
+        height:280px;
+    }
+    .font1{
+        font-size: 30px;
+    }
+
+    .font2{
+        font-size: 50px;
+    }
+    .font3, .font3bln{
+        font-size: 26px;
+    }
+    .font4{
+        font-size: 14px;
+    }
+    .fontfoot{
+        font-size: 12px;
+
+    }
+    .font6{
+        font-size: 18px;
+    }
+    .pantalla_movil{
+        display: block;
+    }
+    
+    .pantalla{
+        display: none;
+    }
+    .idioma{
+        display: none;
+    }
+
+    .imgh{
+        background-image: url(img_webp/hero_movil.webp);
+        background-size: cover;
+    }
+    .imgcontacto{
+        background-image: url(img_webp/contacto_movil.webp);
+        background-size: cover;
+        height: 180px;
+    }
+    .font2:hover + .subraya{
+        border-left: solid 250px rgba(162, 123, 92, 1);
+        transition: 1.5s;
+    }
+
+    .imglogofoot{
+        height: 100px;
+    }
+    .imgredes{
+        height: 30px;
+    }
+    .imgestudio1{
+        background-image: url(img_webp/estudio1_movil.webp);
+        background-size: cover;
+        height: 250px;
+        width: 100%;
+    }
+    .imgestudio2{
+        background-image: url(img_webp/estudio2_movil.webp);
+        background-size: cover;
+        height: 250px;
+        width: 100%;
+    }
+    }

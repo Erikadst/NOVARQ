@@ -1,0 +1,118 @@
+.nav-menu {
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex; /* Coloca los li en fila horizontal */
+    gap: 20px; /* Espacio entre cada elemento del menú */
+}
+
+/* Enlaces del menú */
+.nav-menu a {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    text-decoration: none;
+    color:rgba(44, 54, 57, 1);
+    padding: 8px 12px;
+    transition: background 0.3s ease;
+}
+
+/* =========================
+   EFECTO HOVER
+========================= */
+.nav-menu a:hover {
+    color: rgba(162, 123, 92, 1);
+    
+}
+
+/* =========================
+   ENLACE ACTIVO
+========================= */
+.nav-menu a.active {
+    color: rgba(162, 123, 92, 1);
+    font-weight: 600;
+}
+
+/* =========================
+   BOTÓN HAMBURGUESA
+========================= */
+.hamburger {
+    display: none; /* Oculto en escritorio */
+    flex-direction: column; /* Las líneas se colocan en columna */
+    cursor: pointer; /* Cambia el cursor al pasar por encima */
+    gap: 5px;
+}
+
+/* Cada línea del botón */
+.hamburger span {
+    width: 25px;
+    height: 3px; 
+    background-color: rgba(44, 54, 57, 1);
+    transition: 0.3s;
+}
+
+/* =========================
+   ANIMACIÓN DEL BOTÓN
+   (cuando tiene clase .open)
+========================= */
+
+/* Primera línea rota */
+.hamburger.open span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+/* Segunda línea desaparece */
+.hamburger.open span:nth-child(2) {
+    opacity: 0;
+}
+
+/* Tercera línea rota en sentido contrario */
+.hamburger.open span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+    /* Muestra el botón hamburguesa en móvil */
+    .hamburger {
+        display: flex;
+        z-index: 999;
+    }
+    .hamburger.open span{
+    background-color: rgb(166, 180, 182);
+    }
+    /* Menú desplegable */
+    .nav {
+        position: absolute; /* Se posiciona respecto al header */
+        top: 0; /* Separado desde arriba */
+        left: 0;
+        width: 100%; /* Ocupa todo el ancho */
+        background-color:rgba(44, 54, 57, 0.915); /* Fondo gris */
+        display: none; /* Oculto por defecto */
+        transition: 2s;
+        height: 100vh;
+        width: 100%;
+    }
+
+    /* Cuando el menú está activo (con JS) */
+    .nav.active {
+        display: block; /* Se muestra */
+        
+    }
+
+    /* El menú cambia a vertical */
+    .nav-menu {
+        font-weight: 400;
+        flex-direction: column;
+        padding-top: 120px;
+        padding-right: 35px;
+        text-align: right;
+    }
+
+    .nav-menu li {
+        margin-bottom: 10px;
+    }
+    .nav-menu a {
+        color:rgb(166, 180, 182);
+    }
+}
